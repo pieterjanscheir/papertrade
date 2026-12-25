@@ -10,7 +10,7 @@ A good-looking paper-trading app you can fork for a hackathon. Buy and sell stoc
 
 ```bash
 npm install
-cp .env.example .env.local   # sets the site password (SITE_PASSWORD=lynx)
+cp .env.example .env.local   # sets the site password (`SITE_PASSWORD`)
 npm run dev
 ```
 
